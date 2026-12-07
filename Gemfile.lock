@@ -18,7 +18,7 @@ GEM
     rake (13.4.2)
     reline (0.7.0)
       io-console (~> 0.5)
-    rubyzip (3.2.2)
+    rubyzip (3.7.1)
     sqlite3 (2.10.2)
       mini_portile2 (~> 2.8.0)
 
